@@ -31,5 +31,16 @@
   <groupId>org.kie.kogito</groupId>
   <version>999-SNAPSHOT</version>
   <artifactId>kogito-ide-config</artifactId>
-
+  <distributionManagement>
+    <snapshotRepository>
+      <id>elanbase-nexus</id>
+      <name>Nexus Elanbase Snapshot</name>
+      <url>https://nexus.elanbase.com/repository/tdsj-snapshot/</url>
+    </snapshotRepository>
+    <repository>
+      <id>elanbase-nexus</id>
+      <name>Nexus Elanbase release</name>
+      <url>https://nexus.elanbase.com/repository/tdsj-release/</url>
+    </repository>
+  </distributionManagement>
 </project>
